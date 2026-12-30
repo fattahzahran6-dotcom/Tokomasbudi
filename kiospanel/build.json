@@ -1,0 +1,10 @@
+{
+  "platform": "android",
+  "kind": "expo",
+  "name": "tokomasbudi",
+  "slug": "tokomasbudi",
+  "package": "com.tokomasbudi.app",
+  "bundle": "com.tokomasbudi.app",
+  "versionCode": 1,
+  "keySha256": "CD:3E:D8:44:55:FB:12:B8:07:81:90:1E:17:C2:C8:FA:C4:FB:22:AF:32:61:74:0D:53:93:D5:A1:76:43:1A:29"
+}
